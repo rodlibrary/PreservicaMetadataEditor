@@ -1,2 +1,2 @@
 pyPreservica>=4.3
-lxml>=5.0
+lxml>=6.2.1
